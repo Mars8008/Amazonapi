@@ -23,4 +23,4 @@ app.use("/",categoriesRoutes);
 
 app.listen(
     process.env.PORT, 
-    console.log(`hello express ${process.env.PORT}  deer aslaa `));
+    console.log(`hello express ${process.env.PORT}   deer aslaa `));

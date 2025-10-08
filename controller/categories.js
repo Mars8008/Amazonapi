@@ -42,6 +42,6 @@ exports.createCategory = (req, res, next) => {
 exports.deleteCategory = (req, res, next) => {
     
     res.status(200).json({sucess: true,
-        data: `${req.params.id} id-tai category medeellig ustgana `,
+        data: `${req.params.id} id-tai category medeellig delete hiine `,
     })
 }
